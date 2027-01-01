@@ -1,0 +1,1 @@
+{"jobs":[{"name":"Windows","status":"completed","conclusion":"success","steps":[{"name":"test","conclusion":"success"}]},{"name":"Linux","status":"completed","conclusion":"success","steps":[{"name":"test","conclusion":"success"}]},{"name":"macOS","status":"completed","conclusion":"cancelled","steps":[]}]}
