@@ -1,0 +1,4 @@
+2027-01-01T12:00:00.000Z ##[group]Run npm ci
+2027-01-01T12:00:01.000Z npm error code ERESOLVE
+2027-01-01T12:00:01.001Z npm error ERESOLVE unable to resolve dependency tree
+2027-01-01T12:00:01.002Z ##[error]Process completed with exit code 1.
