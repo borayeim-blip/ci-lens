@@ -1,0 +1,17 @@
+name: CI Lens
+description: Generate a privacy-conscious CI log diagnosis in the GitHub Actions job summary.
+branding:
+  icon: search
+  color: blue
+inputs:
+  log-file:
+    description: Path to the saved build log
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Analyze the saved log
+      shell: bash
+      env:
+        CI_LENS_LOG_FILE: ${{ inputs.log-file }}
+      run: python "$GITHUB_ACTION_PATH/action_runner.py"
